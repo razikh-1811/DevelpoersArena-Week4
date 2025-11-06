@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Urban Spoon | Visakhapatnam Restaurant</title>
+    
+    <!-- Google Font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <!-- Logo/Brand Name -->
+            <a href="#home" class="nav-logo">
+                The Urban Spoon
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <div class="nav-menu" id="desktop-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+            
+            <!-- Mobile Menu Button (Hamburger) -->
+            <button id="mobile-menu-btn" class="nav-toggle">
+                <i id="menu-icon" class="fas fa-bars"></i>
+                <i id="close-icon" class="fas fa-times"></i>
+            </button>
+        </nav>
+        
+        <!-- Mobile Menu (Dropdown) -->
+        <div id="mobile-menu" class="mobile-nav">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#menu" class="mobile-nav-link">Menu</a>
+            <a href="#gallery" class="mobile-nav-link">Gallery</a>
+            <a href="#contact" class="mobile-nav-link">Contact</a>
+        </div>
+    </header>
+
+    <!-- Section: Hero -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1 class="hero-title">Experience The Urban Spoon</h1>
+                <p class="hero-subtitle">Locally Sourced. Crafted with Passion.</p>
+                <a href="#menu" class="btn btn-primary">View Our Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: About Us -->
+    <section id="about" class="section">
+        <div class="container section-grid">
+            <!-- Image -->
+            <div class="about-image-container">
+                <img src="https://placehold.co/600x400/b48c5a/ffffff?text=Our+Passionate+Team" 
+                     alt="Our team in the kitchen" 
+                     class="img-responsive"
+                     onerror="this.src='https://placehold.co/600x400/cccccc/333333?text=Image+Loading+Error'">
+            </div>
+            <!-- Text Content -->
+            <div class="about-content">
+                <h2 class="section-title">Our Story</h2>
+                <p class="section-text">
+                    Welcome to The Urban Spoon, where culinary craft meets local heart. We believe that great food starts with fresh, locally-sourced ingredients and a passion for flavor. 
+                </p>
+                <p class="section-text">
+                    Founded in 2015, our mission has always been to create a warm, welcoming space for our community to gather, share, and enjoy unforgettable meals. From our farm-to-table salads to our signature aged steaks, every dish is a celebration of quality.
+                </p>
+                <a href="#contact" class="btn btn-secondary">Meet the Team</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Menu Highlights -->
+    <section id="menu" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Menu Highlights</h2>
+            <div class="menu-grid">
+                <!-- Menu Item 1 -->
+                <div class="menu-card">
+                    <img src="https://placehold.co/600x400/a9a9a9/ffffff?text=Gourmet+Burger" 
+                         alt="Gourmet Burger" 
+                         class="menu-card-img"
+                         onerror="this.src='https://placehold.co/600x400/cccccc/333333?text=Image+Loading+Error'">
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Signature Spoon Burger</h3>
+                        <p class="menu-card-desc">
+                            Aged beef patty, smoked gouda, crispy onion straws, and our secret spoon sauce on a toasted brioche bun.
+                        </p>
+                        <span class="menu-card-price">₹450.00</span>
+                    </div>
+                </div>
+                <!-- Menu Item 2 -->
+                <div class="menu-card">
+                    <img src="https://placehold.co/600x400/c2b280/ffffff?text=Salmon+Dish" 
+                         alt="Pan-Seared Salmon" 
+                         class="menu-card-img"
+                         onerror="this.src='https://placehold.co/600x400/cccccc/333333?text=Image+Loading+Error'">
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Pan-Seared Salmon</h3>
+                        <p class="menu-card-desc">
+                            Crispy-skin salmon served over a bed of quinoa, roasted asparagus, and a lemon-dill butter sauce.
+                        </p>
+                        <span class="menu-card-price">₹750.00</span>
+                    </div>
+                </div>
+                <!-- Menu Item 3 -->
+                <div class="menu-card">
+                    <img src="https://placehold.co/600x400/d2b48c/ffffff?text=Pasta+Dish" 
+                         alt="Truffle Mushroom Pasta" 
+                         class="menu-card-img"
+                         onerror="this.src='https://placehold.co/600x400/cccccc/333333?text=Image+Loading+Error'">
+                    <div class="menu-card-content">
+                        <h3 class="menu-card-title">Truffle Mushroom Pasta</h3>
+                        <p class="menu-card-desc">
+                            House-made pappardelle, wild mushroom medley, spinach, and a creamy white truffle parmesan sauce.
+                        </p>
+                        <span class="menu-card-price">₹600.00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="#" class="btn btn-primary">View Full Menu (PDF)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Gallery -->
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2 class="section-title text-center">Our Vibe</h2>
+            <div class="gallery-grid">
+                <img src="https://placehold.co/400x400/888888/ffffff?text=Food+Plating" alt="Beautifully plated dish" class="gallery-img" onerror="this.src='https://placehold.co/400x400/cccccc/333333?text=Error'">
+                <img src="https://placehold.co/400x400/777777/ffffff?text=Restaurant+Interior" alt="Interior of the restaurant" class="gallery-img" onerror="this.src='https://placehold.co/400x400/cccccc/333333?text=Error'">
+                <img src="https://placehold.co/400x400/666666/ffffff?text=Smiling+Staff" alt="Smiling staff member" class="gallery-img" onerror="this.src='https://placehold.co/400x400/cccccc/333333?text=Error'">
+                <img src="https://placehold.co/400x400/555555/ffffff?text=Cocktail+Drink" alt="Artisanal cocktail" class="gallery-img" onerror="this.src='https://placehold.co/400x400/cccccc/333333?text=Error'">
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Contact & Location -->
+    <section id="contact" class="section bg-dark">
+        <div class="container section-grid">
+            <!-- Info Side -->
+            <div class="contact-info">
+                <h2 class="section-title">Visit Us</h2>
+                <p class="contact-text">
+                    <i class="fas fa-map-marker-alt"></i>
+                    123 Beach Road, Lawsons Bay, Visakhapatnam, AP 530017
+                </p>
+                <p class="contact-text">
+                    <i class="fas fa-phone"></i>
+                    +91 98765 43210
+                </p>
+                
+                <h3 class="contact-subheader">Opening Hours</h3>
+                <ul class="contact-hours">
+                    <li><span>Mon - Fri:</span> 11:00 AM - 10:00 PM</li>
+                    <li><span>Saturday:</span> 10:00 AM - 11:00 PM</li>
+                    <li><span>Sunday:</span> 10:00 AM - 9:00 PM</li>
+                </ul>
+            </div>
+            
+            <!-- Form Side -->
+            <div class="contact-form-container">
+                <h2 class="section-title">Get in Touch</h2>
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" class="form-input" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-socials">
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </div>
+            <p class="footer-copy">&copy; 2025 The Urban Spoon. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS File -->
+    <script src="script.js"></script>
+</body>
+</html>
